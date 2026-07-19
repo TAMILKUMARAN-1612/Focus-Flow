@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow Webinar Intelligence Platform",
+  "description": "AI webinar study companion that automatically transforms webinar and lecture recordings into chapter-wise study notes, conceptual glossaries, interactive active-recall quizzes, flashcards, and queryable knowledge.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
